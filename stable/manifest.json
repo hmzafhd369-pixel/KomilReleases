@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "packageName": "com.komil.assistant",
+  "versionCode": 0,
+  "versionName": "0.0.0",
+  "minimumSupportedVersionCode": 0,
+  "publishedAt": null,
+  "releaseNotes": "",
+  "fullApk": {
+    "url": null,
+    "sha256": null,
+    "sizeBytes": null
+  },
+  "delta": {
+    "baseVersionCode": null,
+    "url": null,
+    "sha256": null,
+    "sizeBytes": null
+  },
+  "signature": null
+}
